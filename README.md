@@ -134,3 +134,4 @@ All contributions to `cluster-ui` are welcome under the following conditions:
 
 Cluster Community & Fair-Source License (CCFL v2.0 / Strict-Distribution).  
 Copyright (c) 2026 Mohammad Zaid (zk-mohammad) / Cluster Organization. See [LICENSE](LICENSE) for details.
+
